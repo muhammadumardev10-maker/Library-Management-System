@@ -1,0 +1,517 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb0"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7b"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-09-23T08:18:37.123Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-07T08:18:37.123Z"
+    },
+    "returnDate": {
+      "$date": "2026-10-03T08:18:37.123Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.123Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.123Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb1"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-10-08T08:18:37.125Z"
+    },
+    "dueDate": {
+      "$date": "2026-10-22T08:18:37.125Z"
+    },
+    "returnDate": {
+      "$date": "2026-10-28T08:18:37.125Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.125Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.125Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb3"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7d"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-12-12T08:18:37.128Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-26T08:18:37.128Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.129Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.129Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb4"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9d"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7b"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-10-23T08:18:37.138Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-06T08:18:37.138Z"
+    },
+    "returnDate": {
+      "$date": "2026-11-02T08:18:37.138Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.138Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.138Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb5"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9d"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd81"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-12T08:18:37.140Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-26T08:18:37.140Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.140Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.140Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb6"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9e"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-02T08:18:37.147Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-16T08:18:37.147Z"
+    },
+    "returnDate": {
+      "$date": "2026-11-12T08:18:37.147Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.147Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.147Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb7"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9e"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd8a"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-22T08:18:37.149Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-06T08:18:37.149Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.149Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.149Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb8"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9f"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7b"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-07T08:18:37.156Z"
+    },
+    "dueDate": {
+      "$date": "2026-11-21T08:18:37.156Z"
+    },
+    "returnDate": {
+      "$date": "2026-11-27T08:18:37.156Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.157Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.157Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdba"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9f"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd87"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-12-17T08:18:37.160Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-31T08:18:37.160Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.160Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.160Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdbb"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda0"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7d"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-17T08:18:37.166Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-01T08:18:37.166Z"
+    },
+    "returnDate": {
+      "$date": "2026-12-02T08:18:37.166Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.166Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.166Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdbd"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda0"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7e"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-11-27T08:18:37.170Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-11T08:18:37.170Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.170Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.170Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdbe"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda1"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-12-02T08:18:37.179Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-16T08:18:37.179Z"
+    },
+    "returnDate": {
+      "$date": "2026-12-10T08:18:37.179Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.179Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.179Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdbf"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda2"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd81"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-12-07T08:18:37.181Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-21T08:18:37.181Z"
+    },
+    "returnDate": {
+      "$date": "2026-12-19T08:18:37.181Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.182Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.182Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc0"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda3"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd8a"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-12-14T08:18:37.183Z"
+    },
+    "dueDate": {
+      "$date": "2026-12-28T08:18:37.183Z"
+    },
+    "returnDate": null,
+    "status": "issued",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.183Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.183Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc1"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd88"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-08-14T08:18:37.191Z"
+    },
+    "dueDate": {
+      "$date": "2026-08-28T08:18:37.191Z"
+    },
+    "returnDate": {
+      "$date": "2026-08-26T08:18:37.191Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.191Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.191Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc2"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9d"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-08-24T08:18:37.197Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-07T08:18:37.197Z"
+    },
+    "returnDate": {
+      "$date": "2026-09-03T08:18:37.197Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.197Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.197Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc3"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda4"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd80"
+    },
+    "issuedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "issueDate": {
+      "$date": "2026-09-13T08:18:37.198Z"
+    },
+    "dueDate": {
+      "$date": "2026-09-27T08:18:37.198Z"
+    },
+    "returnDate": {
+      "$date": "2026-10-13T08:18:37.198Z"
+    },
+    "status": "returned",
+    "renewals": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.198Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.198Z"
+    }
+  }
+]

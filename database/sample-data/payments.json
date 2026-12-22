@@ -1,0 +1,54 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdcc"
+    },
+    "fine": {
+      "$oid": "6b2a325daba9cb816affcdb2"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "amount": 120,
+    "method": "cash",
+    "status": "completed",
+    "receivedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "paidAt": {
+      "$date": "2026-12-22T08:18:37.219Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.219Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.219Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdcd"
+    },
+    "fine": {
+      "$oid": "6b2a325daba9cb816affcdb9"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9f"
+    },
+    "amount": 60,
+    "method": "cash",
+    "status": "completed",
+    "receivedBy": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "paidAt": {
+      "$date": "2026-12-22T08:18:37.223Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.223Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.223Z"
+    }
+  }
+]

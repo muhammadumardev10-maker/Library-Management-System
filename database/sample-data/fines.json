@@ -1,0 +1,121 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb2"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "borrowing": {
+      "$oid": "6b2a325daba9cb816affcdb1"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "reason": "overdue",
+    "daysLate": 6,
+    "amount": 120,
+    "paidAmount": 120,
+    "status": "paid",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.127Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.215Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdb9"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9f"
+    },
+    "borrowing": {
+      "$oid": "6b2a325daba9cb816affcdb8"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7b"
+    },
+    "reason": "overdue",
+    "daysLate": 6,
+    "amount": 120,
+    "paidAmount": 60,
+    "status": "unpaid",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.159Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.222Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdbc"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda0"
+    },
+    "borrowing": {
+      "$oid": "6b2a325daba9cb816affcdbb"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7d"
+    },
+    "reason": "overdue",
+    "daysLate": 1,
+    "amount": 20,
+    "paidAmount": 0,
+    "status": "unpaid",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.168Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.168Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc4"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda4"
+    },
+    "borrowing": {
+      "$oid": "6b2a325daba9cb816affcdc3"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd80"
+    },
+    "reason": "overdue",
+    "daysLate": 16,
+    "amount": 320,
+    "paidAmount": 0,
+    "status": "unpaid",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.201Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.201Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdcb"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda3"
+    },
+    "reason": "damage",
+    "daysLate": 0,
+    "amount": 500,
+    "paidAmount": 0,
+    "status": "unpaid",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.208Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.208Z"
+    }
+  }
+]

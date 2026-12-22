@@ -1,0 +1,114 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd75"
+    },
+    "name": "McGraw-Hill",
+    "address": "New York",
+    "email": "contact3@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7a"
+    },
+    "name": "Cambridge University Press",
+    "address": "Cambridge",
+    "email": "contact8@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd79"
+    },
+    "name": "Penguin Books",
+    "address": "London",
+    "email": "contact7@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd74"
+    },
+    "name": "O'Reilly Media",
+    "address": "Sebastopol",
+    "email": "contact2@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd78"
+    },
+    "name": "MIT Press",
+    "address": "Cambridge",
+    "email": "contact6@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "name": "Addison-Wesley",
+    "address": "Boston",
+    "email": "contact4@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "name": "Pearson",
+    "address": "London",
+    "email": "contact1@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd77"
+    },
+    "name": "Wiley",
+    "address": "Hoboken",
+    "email": "contact5@publisher.example",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.066Z"
+    }
+  }
+]

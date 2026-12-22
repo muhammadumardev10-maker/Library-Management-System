@@ -1,0 +1,114 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "name": "Databases",
+    "description": "Databases books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.042Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.042Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "name": "Software Engineering",
+    "description": "Software Engineering books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd66"
+    },
+    "name": "Literature",
+    "description": "Literature books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "name": "Programming",
+    "description": "Programming books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd65"
+    },
+    "name": "Artificial Intelligence",
+    "description": "Artificial Intelligence books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd64"
+    },
+    "name": "Computer Networks",
+    "description": "Computer Networks books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd67"
+    },
+    "name": "Mathematics",
+    "description": "Mathematics books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd68"
+    },
+    "name": "Business",
+    "description": "Business books",
+    "status": "active",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.043Z"
+    }
+  }
+]

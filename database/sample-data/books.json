@@ -1,0 +1,902 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7e"
+    },
+    "title": "Scaling MongoDB",
+    "isbn": "9789690000040",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6b"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd74"
+    },
+    "publishedYear": 2011,
+    "totalCopies": 1,
+    "availableCopies": 0,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "A-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.172Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7b"
+    },
+    "title": "Database System Concepts",
+    "isbn": "9789690000019",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd69"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd75"
+    },
+    "publishedYear": 2019,
+    "totalCopies": 5,
+    "availableCopies": 5,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "A-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7d"
+    },
+    "title": "MongoDB: The Definitive Guide",
+    "isbn": "9789690000033",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6b"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd74"
+    },
+    "publishedYear": 2019,
+    "totalCopies": 3,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "A-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.131Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd84"
+    },
+    "title": "The C++ Programming Language",
+    "isbn": "9789690000101",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd71"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "publishedYear": 2013,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "C-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd80"
+    },
+    "title": "Clean Architecture",
+    "isbn": "9789690000064",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6c"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2017,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd82"
+    },
+    "title": "Refactoring",
+    "isbn": "9789690000088",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd70"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "publishedYear": 2018,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "title": "Clean Code",
+    "isbn": "9789690000057",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6c"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2008,
+    "totalCopies": 4,
+    "availableCopies": 4,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd7c"
+    },
+    "title": "Fundamentals of Database Systems",
+    "isbn": "9789690000026",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6a"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2015,
+    "totalCopies": 4,
+    "availableCopies": 4,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "A-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd83"
+    },
+    "title": "UML Distilled",
+    "isbn": "9789690000095",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd70"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "publishedYear": 2003,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd81"
+    },
+    "title": "Software Engineering",
+    "isbn": "9789690000071",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6d"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2015,
+    "totalCopies": 5,
+    "availableCopies": 4,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.142Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd89"
+    },
+    "title": "Distributed Systems",
+    "isbn": "9789690000156",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd64"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6e"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2007,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "D-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd85"
+    },
+    "title": "Programming: Principles and Practice Using C++",
+    "isbn": "9789690000118",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd71"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "publishedYear": 2014,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "C-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8e"
+    },
+    "title": "Operating System Concepts",
+    "isbn": "9789690000200",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd69"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd75"
+    },
+    "publishedYear": 2018,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "C-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8b"
+    },
+    "title": "Human Compatible",
+    "isbn": "9789690000170",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd65"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6f"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2019,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "E-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8f"
+    },
+    "title": "Patterns of Enterprise Application Architecture",
+    "isbn": "9789690000217",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd70"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd76"
+    },
+    "publishedYear": 2002,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd90"
+    },
+    "title": "Persuasion",
+    "isbn": "9789690000224",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd66"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd72"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 1817,
+    "totalCopies": 1,
+    "availableCopies": 1,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "F-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd91"
+    },
+    "title": "Discrete Mathematics Workbook",
+    "isbn": "9789690000231",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd67"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6a"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd77"
+    },
+    "publishedYear": 2016,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "G-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd92"
+    },
+    "title": "Linear Algebra Notes",
+    "isbn": "9789690000248",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd67"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6f"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd78"
+    },
+    "publishedYear": 2012,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "G-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd93"
+    },
+    "title": "Algorithms in Practice",
+    "isbn": "9789690000255",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd71"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd78"
+    },
+    "publishedYear": 2021,
+    "totalCopies": 4,
+    "availableCopies": 4,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "C-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd94"
+    },
+    "title": "Network Security Basics",
+    "isbn": "9789690000262",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd64"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6e"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd77"
+    },
+    "publishedYear": 2020,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "D-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd86"
+    },
+    "title": "Agile Software Development",
+    "isbn": "9789690000125",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd62"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6c"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2002,
+    "totalCopies": 1,
+    "availableCopies": 1,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "B-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd95"
+    },
+    "title": "Data Warehousing Primer",
+    "isbn": "9789690000279",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd61"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6a"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd77"
+    },
+    "publishedYear": 2017,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "A-2",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd87"
+    },
+    "title": "Computer Networks",
+    "isbn": "9789690000132",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd64"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6e"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2011,
+    "totalCopies": 4,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "D-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.162Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd96"
+    },
+    "title": "Software Project Management",
+    "isbn": "9789690000286",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd68"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6d"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd7a"
+    },
+    "publishedYear": 2016,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "H-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8c"
+    },
+    "title": "Pride and Prejudice",
+    "isbn": "9789690000187",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd66"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd72"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 1813,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "F-3",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8a"
+    },
+    "title": "Artificial Intelligence: A Modern Approach",
+    "isbn": "9789690000163",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd65"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6f"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2020,
+    "totalCopies": 4,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "E-1",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.185Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd98"
+    },
+    "title": "Sense and Sensibility",
+    "isbn": "9789690000309",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd66"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd72"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd79"
+    },
+    "publishedYear": 1811,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "F-5",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd97"
+    },
+    "title": "Digital Business Strategy",
+    "isbn": "9789690000293",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd68"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd70"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd7a"
+    },
+    "publishedYear": 2022,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "H-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd8d"
+    },
+    "title": "Emma",
+    "isbn": "9789690000194",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd66"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd72"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 1815,
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "F-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd88"
+    },
+    "title": "Modern Operating Systems",
+    "isbn": "9789690000149",
+    "category": {
+      "$oid": "6b2a325daba9cb816affcd63"
+    },
+    "authors": [
+      {
+        "$oid": "6b2a325daba9cb816affcd6e"
+      }
+    ],
+    "publisher": {
+      "$oid": "6b2a325daba9cb816affcd73"
+    },
+    "publishedYear": 2014,
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "language": "English",
+    "edition": "1st",
+    "shelfNumber": "C-4",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.075Z"
+    }
+  }
+]

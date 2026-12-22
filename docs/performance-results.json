@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "date": "2026-12-22T08:19:21.284Z",
+    "mongodb": "8.0.40",
+    "cpu": "2 x Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "memoryGB": 8,
+    "platform": "Linux 6.18.44-fc-v4990",
+    "repeats": 15,
+    "sizes": {
+      "books": 100000,
+      "users": 20000,
+      "borrowings": 200000,
+      "reservations": 50000
+    }
+  },
+  "results": [
+    {
+      "id": "Q1",
+      "name": "ISBN lookup",
+      "collection": "books",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 100000,
+        "returned": 1,
+        "serverMs": 49,
+        "clientMedianMs": 48.924
+      },
+      "after": {
+        "plan": "EXPRESS_IXSCAN(uniq_isbn)",
+        "keysExamined": 1,
+        "docsExamined": 1,
+        "returned": 1,
+        "serverMs": 0,
+        "clientMedianMs": 0.498
+      }
+    },
+    {
+      "id": "Q2",
+      "name": "Member by email",
+      "collection": "users",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 20000,
+        "returned": 1,
+        "serverMs": 9,
+        "clientMedianMs": 10.69
+      },
+      "after": {
+        "plan": "EXPRESS_IXSCAN(uniq_email)",
+        "keysExamined": 1,
+        "docsExamined": 1,
+        "returned": 1,
+        "serverMs": 0,
+        "clientMedianMs": 0.37
+      }
+    },
+    {
+      "id": "Q3",
+      "name": "Title prefix (case-sensitive)",
+      "collection": "books",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 100000,
+        "returned": 112,
+        "serverMs": 41,
+        "clientMedianMs": 49.174
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(book_title)",
+        "keysExamined": 113,
+        "docsExamined": 112,
+        "returned": 112,
+        "serverMs": 0,
+        "clientMedianMs": 1.168
+      }
+    },
+    {
+      "id": "Q4",
+      "name": "Title substring (case-insensitive)",
+      "collection": "books",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 100000,
+        "returned": 18873,
+        "serverMs": 64,
+        "clientMedianMs": 149.143
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(book_title)",
+        "keysExamined": 100000,
+        "docsExamined": 18873,
+        "returned": 18873,
+        "serverMs": 85,
+        "clientMedianMs": 167.892
+      }
+    },
+    {
+      "id": "Q5",
+      "name": "Books in a category",
+      "collection": "books",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 100000,
+        "returned": 1934,
+        "serverMs": 33,
+        "clientMedianMs": 42.932
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(book_category)",
+        "keysExamined": 1934,
+        "docsExamined": 1934,
+        "returned": 1934,
+        "serverMs": 2,
+        "clientMedianMs": 9.142
+      }
+    },
+    {
+      "id": "Q6",
+      "name": "Books by an author",
+      "collection": "books",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 100000,
+        "returned": 16,
+        "serverMs": 38,
+        "clientMedianMs": 49.571
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(book_author)",
+        "keysExamined": 16,
+        "docsExamined": 16,
+        "returned": 16,
+        "serverMs": 0,
+        "clientMedianMs": 0.79
+      }
+    },
+    {
+      "id": "Q7",
+      "name": "Borrowings of a member",
+      "collection": "borrowings",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 200000,
+        "returned": 10,
+        "serverMs": 71,
+        "clientMedianMs": 67.832
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(borrowing_member)",
+        "keysExamined": 10,
+        "docsExamined": 10,
+        "returned": 10,
+        "serverMs": 0,
+        "clientMedianMs": 0.941
+      }
+    },
+    {
+      "id": "Q8",
+      "name": "Borrowings of a book",
+      "collection": "borrowings",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 200000,
+        "returned": 2,
+        "serverMs": 81,
+        "clientMedianMs": 82.343
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(borrowing_book)",
+        "keysExamined": 2,
+        "docsExamined": 2,
+        "returned": 2,
+        "serverMs": 0,
+        "clientMedianMs": 0.747
+      }
+    },
+    {
+      "id": "Q9",
+      "name": "Overdue loans",
+      "collection": "borrowings",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 200000,
+        "returned": 7477,
+        "serverMs": 69,
+        "clientMedianMs": 123.515
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(status_due)",
+        "keysExamined": 7477,
+        "docsExamined": 7477,
+        "returned": 7477,
+        "serverMs": 20,
+        "clientMedianMs": 42.318
+      }
+    },
+    {
+      "id": "Q10",
+      "name": "Due in the next 3 days",
+      "collection": "borrowings",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 200000,
+        "returned": 1091,
+        "serverMs": 70,
+        "clientMedianMs": 119.23
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(due_date)",
+        "keysExamined": 1091,
+        "docsExamined": 1091,
+        "returned": 1091,
+        "serverMs": 2,
+        "clientMedianMs": 6.509
+      }
+    },
+    {
+      "id": "Q11",
+      "name": "Pending reservations",
+      "collection": "reservations",
+      "before": {
+        "plan": "COLLSCAN",
+        "keysExamined": 0,
+        "docsExamined": 50000,
+        "returned": 2487,
+        "serverMs": 16,
+        "clientMedianMs": 20.492
+      },
+      "after": {
+        "plan": "FETCH <- IXSCAN(reservation_status)",
+        "keysExamined": 2487,
+        "docsExamined": 2487,
+        "returned": 2487,
+        "serverMs": 3,
+        "clientMedianMs": 9.936
+      }
+    }
+  ]
+}

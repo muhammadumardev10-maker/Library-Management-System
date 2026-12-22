@@ -1,0 +1,251 @@
+{
+  "summary": {
+    "date": "2026-12-22T08:18:36.417Z",
+    "mongodb": "8.0.40",
+    "transactions": true,
+    "passed": 30,
+    "total": 30
+  },
+  "results": [
+    {
+      "id": "TC-01",
+      "description": "Successful book insertion",
+      "input": "POST /books with valid data (1 copy)",
+      "expected": "201, availableCopies = 1",
+      "actual": "HTTP 201, availableCopies = 1",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-02",
+      "description": "Duplicate ISBN rejection",
+      "input": "POST /books with the ISBN of TC-01",
+      "expected": "409 duplicate value",
+      "actual": "HTTP 409: Duplicate value for isbn",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-03",
+      "description": "Invalid email rejection",
+      "input": "POST /auth/register, email \"not-an-email\"",
+      "expected": "400 validation error",
+      "actual": "HTTP 400: Enter a valid email address",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-04",
+      "description": "Missing required fields",
+      "input": "POST /books with an empty body",
+      "expected": "400 listing required fields",
+      "actual": "HTTP 400, 8 validation errors (title, isbn, ...)",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-05",
+      "description": "Negative book quantity rejection",
+      "input": "POST /books, totalCopies = -3",
+      "expected": "400 validation error",
+      "actual": "HTTP 400: Path `totalCopies` (-3) is less than minimum allowed value (0).; Path `availableCopies` (-3) is less than minimum allowed value (0).",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-06",
+      "description": "Successful borrowing",
+      "input": "Librarian issues the TC-01 book to member A",
+      "expected": "201, stock 1 -> 0",
+      "actual": "HTTP 201, stock 1 -> 0",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-07",
+      "description": "Borrow an unavailable book",
+      "input": "Issue the same book to member B",
+      "expected": "409, no record created",
+      "actual": "HTTP 409: Book is not available",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-08",
+      "description": "Successful book return",
+      "input": "POST /borrowings/:id/return",
+      "expected": "200, status returned, stock 0 -> 1",
+      "actual": "HTTP 200, status returned, stock 1",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-09",
+      "description": "Overdue borrowing detection",
+      "input": "Issue a book, move issue/due date into the past, GET ?status=overdue",
+      "expected": "Loan listed with isOverdue = true",
+      "actual": "Listed, isOverdue = true, estimated fine = 100",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-10",
+      "description": "Fine calculation on late return",
+      "input": "Return the loan about 5 days late at PKR 20/day",
+      "expected": "Fine = 5 x 20 = 100",
+      "actual": "daysLate = 5, amount = 100",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-11",
+      "description": "Unauthorized API access",
+      "input": "GET /members with no token and with a forged token",
+      "expected": "401 for both",
+      "actual": "HTTP 401 and HTTP 401",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-12",
+      "description": "Role-based access restrictions",
+      "input": "Member: add book, open dashboard. Librarian: create admin, change settings",
+      "expected": "403 for all four",
+      "actual": "403, 403, 403, 403",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-13",
+      "description": "Aggregation report correctness",
+      "input": "Compare 4 pipelines with independent counts",
+      "expected": "All totals match",
+      "actual": "Borrowings 19, books 31, fines billed 1180: all match",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-14",
+      "description": "Query performance before and after indexing",
+      "input": "explain() on an ISBN lookup among 5,000 documents",
+      "expected": "COLLSCAN/5000 examined -> IXSCAN/1 examined",
+      "actual": "Before: 5000 examined; after: 1 examined (index used)",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-15",
+      "description": "Borrowing limit enforced",
+      "input": "Issue 4 different books to one member (limit 3)",
+      "expected": "First 3 succeed, 4th gets 409",
+      "actual": "Statuses 201, 201, 201, 409",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-16",
+      "description": "Concurrent requests for the last copy",
+      "input": "2 simultaneous issue requests for a 1-copy book",
+      "expected": "Exactly one 201, one 409, stock 0",
+      "actual": "Statuses 201, 409; stock 0",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-17",
+      "description": "Database validator rejects bad data written directly",
+      "input": "insertOne into books (negative stock) and borrowings (return before issue)",
+      "expected": "Both rejected (code 121)",
+      "actual": "Error codes 121, 121",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-18",
+      "description": "Referential integrity on delete",
+      "input": "DELETE a category and a book that are referenced",
+      "expected": "409 for both",
+      "actual": "HTTP 409: Cannot delete: category is used by books | HTTP 409: Cannot delete: book has borrowing history (set copies to 0 to retire it)",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-19",
+      "description": "Public registration cannot choose a role",
+      "input": "POST /auth/register with role \"admin\"",
+      "expected": "Account created as member",
+      "actual": "role = member, password hash not returned",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-20",
+      "description": "Member data isolation",
+      "input": "Member A lists loans with ?user=<member B>",
+      "expected": "Only member A records",
+      "actual": "1 rows, all owned by member A",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-21",
+      "description": "Reservation queue is respected",
+      "input": "Member B reserves a returned copy first; issue it to member A",
+      "expected": "409 reserved; member B can borrow",
+      "actual": "HTTP 409: Available copies are reserved for other members; reserver got 201",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-22",
+      "description": "Fine payment and overpayment",
+      "input": "Pay 500 then 100 against the 100 fine",
+      "expected": "400, then fine marked paid",
+      "actual": "HTTP 400, then status paid",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-23",
+      "description": "CRUD on every resource",
+      "input": "Create, read, update, delete categories, authors, publishers, users, fines, reservations",
+      "expected": "All return 201/200/204",
+      "actual": "6 resources plus books completed; borrowing delete 204",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-24",
+      "description": "All reports and advanced queries respond",
+      "input": "GET every /reports/:name and /queries/:name",
+      "expected": "All 200",
+      "actual": "7 reports and 13 queries returned 200",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-25",
+      "description": "Successful registration and duplicate email",
+      "input": "Register the same email twice",
+      "expected": "201, then 409",
+      "actual": "201, then HTTP 409: Duplicate value for email",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-26",
+      "description": "Login, HTTP-only cookie, wrong password, logout",
+      "input": "Log in, call /auth/me with the cookie, log out",
+      "expected": "Cookie works; wrong password 401",
+      "actual": "Cookie is HttpOnly; after logout 401; wrong password 401",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-27",
+      "description": "Forgot, reset and change password",
+      "input": "Request a link, reset once, reuse it, then change password",
+      "expected": "Reset works once; old sessions end",
+      "actual": "Reset 200, reuse 400, old token 401, password change 200",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-28",
+      "description": "Member management and weak password",
+      "input": "Librarian adds, searches, deactivates a member",
+      "expected": "201 and listed; weak password 400",
+      "actual": "Created, found by registration number, deactivated (login 403)",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-29",
+      "description": "Duplicate reservation and availability notice",
+      "input": "Reserve the same book twice",
+      "expected": "201 with notifiedAt, then 409",
+      "actual": "201, member notified; second: HTTP 409: This book is already reserved by the member",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-30",
+      "description": "Settings change the fine rate",
+      "input": "Admin sets finePerDay = 50, late return",
+      "expected": "Fine uses 50 per day",
+      "actual": "27 days x 50 = 1350",
+      "status": "Pass"
+    }
+  ]
+}

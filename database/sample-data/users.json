@@ -1,0 +1,539 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9b"
+    },
+    "name": "Bilal Librarian",
+    "email": "bilal@library.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "librarian",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9a"
+    },
+    "name": "Sana Librarian",
+    "email": "sana@library.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "librarian",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd99"
+    },
+    "name": "System Admin",
+    "email": "admin@library.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "admin",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.104Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda7"
+    },
+    "name": "Danish Akram",
+    "email": "danish.akram@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000011",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0012",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdab"
+    },
+    "name": "Adeel Hussain",
+    "email": "adeel.hussain@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000015",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0016",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdaa"
+    },
+    "name": "Hira Nadeem",
+    "email": "hira.nadeem@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000014",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0015",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda9"
+    },
+    "name": "Kamran Shah",
+    "email": "kamran.shah@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000013",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0014",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9c"
+    },
+    "name": "Ayesha Khan",
+    "email": "ayesha.khan@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000000",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0001",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.136Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda4"
+    },
+    "name": "Iqra Saleem",
+    "email": "iqra.saleem@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000008",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0009",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda8"
+    },
+    "name": "Rabia Aslam",
+    "email": "rabia.aslam@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000012",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0013",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda6"
+    },
+    "name": "Noor Fatima",
+    "email": "noor.fatima@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000010",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0011",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdac"
+    },
+    "name": "Mehwish Riaz",
+    "email": "mehwish.riaz@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000016",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0017",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda2"
+    },
+    "name": "Maryam Iqbal",
+    "email": "maryam.iqbal@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000006",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0007",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda1"
+    },
+    "name": "Usman Ahmed",
+    "email": "usman.ahmed@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000005",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0006",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda0"
+    },
+    "name": "Zainab Ali",
+    "email": "zainab.ali@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000004",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0005",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.175Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda5"
+    },
+    "name": "Saad Mehmood",
+    "email": "saad.mehmood@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000009",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0010",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcda3"
+    },
+    "name": "Hassan Javed",
+    "email": "hassan.javed@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000007",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0008",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.187Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9f"
+    },
+    "name": "Hamza Tariq",
+    "email": "hamza.tariq@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000003",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0004",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.164Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9e"
+    },
+    "name": "Fatima Noor",
+    "email": "fatima.noor@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000002",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0003",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.154Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd9d"
+    },
+    "name": "Ali Raza",
+    "email": "ali.raza@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000001",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0002",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 1,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.144Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdae"
+    },
+    "name": "Amna Sheikh",
+    "email": "amna.sheikh@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000018",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0019",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdad"
+    },
+    "name": "Talha Younas",
+    "email": "talha.younas@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000017",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0018",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdaf"
+    },
+    "name": "Farhan Malik",
+    "email": "farhan.malik@student.example",
+    "passwordHash": "SET_BY_SEED_SCRIPT",
+    "role": "member",
+    "phone": "0300-0000019",
+    "address": {
+      "city": "Faisalabad"
+    },
+    "registrationNumber": "LIB-0020",
+    "membershipType": "student",
+    "isActive": true,
+    "tokenVersion": 0,
+    "activeLoans": 0,
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.111Z"
+    }
+  }
+]

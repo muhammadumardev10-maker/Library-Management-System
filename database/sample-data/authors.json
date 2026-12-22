@@ -1,0 +1,132 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6c"
+    },
+    "name": "Robert C. Martin",
+    "country": "USA",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6b"
+    },
+    "name": "Kristina Chodorow",
+    "country": "USA",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd69"
+    },
+    "name": "Abraham Silberschatz",
+    "country": "USA",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6d"
+    },
+    "name": "Ian Sommerville",
+    "country": "UK",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6f"
+    },
+    "name": "Stuart Russell",
+    "country": "UK",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6a"
+    },
+    "name": "Ramez Elmasri",
+    "country": "USA",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd6e"
+    },
+    "name": "Andrew S. Tanenbaum",
+    "country": "Netherlands",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd70"
+    },
+    "name": "Martin Fowler",
+    "country": "UK",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd71"
+    },
+    "name": "Bjarne Stroustrup",
+    "country": "Denmark",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcd72"
+    },
+    "name": "Jane Austen",
+    "country": "UK",
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.057Z"
+    }
+  }
+]

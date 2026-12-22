@@ -1,0 +1,128 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc5"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda1"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7e"
+    },
+    "status": "pending",
+    "reservedAt": {
+      "$date": "2026-12-18T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc6"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda2"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7e"
+    },
+    "status": "pending",
+    "reservedAt": {
+      "$date": "2026-12-20T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc7"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda4"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7d"
+    },
+    "status": "pending",
+    "reservedAt": {
+      "$date": "2026-12-21T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc8"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9d"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd8c"
+    },
+    "status": "cancelled",
+    "reservedAt": {
+      "$date": "2026-12-02T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdca"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcda5"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd8a"
+    },
+    "status": "pending",
+    "reservedAt": {
+      "$date": "2026-12-19T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b2a325daba9cb816affcdc9"
+    },
+    "user": {
+      "$oid": "6b2a325daba9cb816affcd9e"
+    },
+    "book": {
+      "$oid": "6b2a325daba9cb816affcd7f"
+    },
+    "status": "fulfilled",
+    "reservedAt": {
+      "$date": "2026-11-01T08:18:37.202Z"
+    },
+    "createdAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    },
+    "updatedAt": {
+      "$date": "2026-12-22T08:18:37.203Z"
+    }
+  }
+]

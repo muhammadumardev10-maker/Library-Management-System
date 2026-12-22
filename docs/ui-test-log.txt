@@ -1,0 +1,23 @@
+PASS  public landing and catalogue
+PASS  sign up
+PASS  admin dashboard and charts
+PASS  ADD MEMBER through the form
+PASS  edit member
+PASS  member history
+PASS  category add and delete
+PASS  author add
+PASS  publisher add
+PASS  librarian add
+PASS  book add
+PASS  issue book
+PASS  return book
+PASS  overdue return creates fine
+PASS  record payment
+PASS  payments, reservations, reports
+PASS  settings
+PASS  librarian dashboard
+PASS  member reserves
+PASS  member pages, profile, password
+PASS  session survives reload (cookie)
+PASS  forgot and reset password
+Uncaught page errors: 0
