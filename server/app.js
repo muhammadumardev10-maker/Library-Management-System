@@ -7,6 +7,7 @@ const { notFound, errorHandler } = require('./middleware/errorHandler');
 const { connectDB } = require('./config/db');
 
 const app = express();
+app.set('trust proxy', 1);
 app.disable('x-powered-by');
 app.use(cors({ origin: config.clientOrigin, credentials: true }));
 app.use(cookieParser());
