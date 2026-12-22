@@ -10,5 +10,6 @@ const app = require('./app');
   await connectDB();
   const tx = await supportsTransactions();
   console.log(tx ? 'MongoDB transactions: enabled' : 'Standalone MongoDB: using compensating-action fallback');
-  app.listen(config.port, () => console.log(`API listening on http://localhost:${config.port}/api`));
-})().catch((e) => { console.error(e.message); process.exit(1); });
+ const PORT = process.env.PORT || 5000;
+if (!process.env.VERCEL) app.listen(PORT);})
+module.exports = app; 
